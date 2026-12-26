@@ -19,3 +19,5 @@ The Russian IWE template has 170+ forks and 40+ releases. The Workshop has run s
 - **[Library](https://tserenov.com/library/)** — essays and guides, mostly in Russian. Start with [my manifesto in English](https://tserenov.com/library/manifesto/)
 - **[Telegram channel](https://t.me/systemsthinkinglife)** — systems thinking for everyday life, in Russian
 - **[YouTube](https://www.youtube.com/@tserentserenov77)** — open sessions and practice reviews, in Russian
+
+<sub>© Tseren Tserenov. All rights reserved. Reading and linking are welcome.</sub>
